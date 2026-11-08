@@ -23,6 +23,7 @@ A list of databses we might cover.
 * [SurrealDB](https://surrealdb.com/)
 * [FalkorDB](https://www.falkordb.com/)
 * [SQLite](https://sqlite.org/)
+* [TigerBeetle](https://tigerbeetle.com/)
 
 
 ## Related
