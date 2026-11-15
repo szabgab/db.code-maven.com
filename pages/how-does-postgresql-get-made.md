@@ -43,7 +43,7 @@ We'll also take a peek at the patch review process in case anyone in the group i
 * [What we know about the xz Utils backdoor that almost infected the world](https://arstechnica.com/security/2024/04/what-we-know-about-the-xz-utils-backdoor-that-almost-infected-the-world/)
 * [pg_lake: Postgres for Iceberg and Data lakes](https://github.com/Snowflake-Labs/pg_lake)
 * [PGDay Israel](https://pgday.org.il/2026)
-* [PostgreSQL Israeli Commubity](https://www.postgresql.org.il/)
+* [PostgreSQL Israeli Community](https://www.postgresql.org.il/)
 
 
 {% youtube id="KNrW6a9Zr3A" file="2026-11-12-How-does-PostgreSQL-get-made-with-David-and-Elizabeth-Christensen.mp4" %}
