@@ -15,6 +15,8 @@ In this talk we'll introduce Alembic, and how it organizes our DB migrations - l
 
 [Noam Morey](https://www.linkedin.com/in/noam-morey-73249919a/)
 
+I'm a Fullstack developer, with Nym for almost 3 years focusing mostly on the Backend and DB, which we've been running on Postgresql with RDS. My motto is, "I don't have time to not write tests!"
+
 
 ## Length
 
